@@ -6,7 +6,10 @@
         "string"
     ],
     "rounds": 5, # number
-    "timelimit": 0 # number, in seconds
+    "timelimit": 0 # number, in seconds,
+    "users": [
+        {} # user object
+    ]
 }
 ```
 **User**
