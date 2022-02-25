@@ -1,11 +1,11 @@
 **Lobby**
 ```json
 {
-    "id": "string",
-    "categories": [
+    "id": "string", # string
+    "categories": [ # array of strings
         "string"
     ],
-    "rounds": 5,
-    "timelimit": 0
+    "rounds": 5, # number
+    "timelimit": 0 # number, in seconds
 }
 ```
