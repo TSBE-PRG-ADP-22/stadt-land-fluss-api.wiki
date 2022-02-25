@@ -12,6 +12,7 @@ Path: '/lobby/create'
 Parameters: Lobby
 Updates a lobby with user settings.
 ```
+```
 Type: [GET]
 Path: '/lobby/join'
 Parameters: string
