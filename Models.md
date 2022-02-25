@@ -1,1 +1,5 @@
-Text zu Models
+```json
+{
+   "name": "test"
+}
+```
