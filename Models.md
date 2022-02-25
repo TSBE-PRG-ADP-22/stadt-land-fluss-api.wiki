@@ -33,6 +33,7 @@
 ```json
 {
     "key": "string" # string,
-    "answer": "string" # string
+    "answer": "string" # string,
+    "valid": true # boolean
 }
 ```
