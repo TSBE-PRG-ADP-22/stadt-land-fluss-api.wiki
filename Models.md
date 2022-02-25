@@ -9,3 +9,10 @@
     "timelimit": 0 # number, in seconds
 }
 ```
+**User**
+```json
+{
+    "admin": true # bool
+    "name": "string" # string
+}
+```
