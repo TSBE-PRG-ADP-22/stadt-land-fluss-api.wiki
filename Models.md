@@ -20,10 +20,10 @@
     "name": "string" # string
 }
 ```
-**Round**
+**UserRound**
 ```json
 {
-    "user": "string" # string, user id
+    "user": {} # user object
     "answers": [
          {} # answer object
     ]
@@ -32,8 +32,8 @@
 **Answer**
 ```json
 {
-    "key": "string" # string,
-    "answer": "string" # string,
+    "key": "string", # string
+    "answer": "string", # string
     "valid": true # boolean
 }
 ```
