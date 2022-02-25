@@ -6,7 +6,7 @@
         "string"
     ],
     "rounds": 5, # number
-    "timelimit": 0 # number, in seconds, if null there is no limit
+    "timelimit": 0, # number, in seconds, if null there is no limit
     "users": [
         {} # user object
     ]
@@ -15,15 +15,15 @@
 **User**
 ```json
 {
-    "id": "string" # string
-    "admin": true # bool
+    "id": "string", # string
+    "admin": true, # bool
     "name": "string" # string
 }
 ```
 **UserRound**
 ```json
 {
-    "user": {} # user object
+    "user": {}, # user object
     "answers": [
          {} # answer object
     ]
@@ -35,5 +35,20 @@
     "key": "string", # string
     "answer": "string", # string
     "downvotes": 0 # number, amounts of people downvoting the answer to be invalid
+}
+```
+**Ranking**
+```json
+{
+    "rankings": [
+        {} # rank objects, sorted by rank (1st is index 0, second is index 1 etc...)
+    ]
+}
+```
+**Rank**
+```json
+{
+    "user": {}, # user object
+    "points": 0 # total points of the user
 }
 ```
