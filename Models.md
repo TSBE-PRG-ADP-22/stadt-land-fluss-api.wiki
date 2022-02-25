@@ -34,6 +34,6 @@
 {
     "key": "string", # string
     "answer": "string", # string
-    "valid": true # boolean
+    "downvotes": 0 # number, amounts of people downvoting the answer to be invalid
 }
 ```
