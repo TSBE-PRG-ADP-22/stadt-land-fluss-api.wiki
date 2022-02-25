@@ -6,7 +6,7 @@
         "string"
     ],
     "rounds": 5, # number
-    "timelimit": 0 # number, in seconds,
+    "timelimit": 0 # number, in seconds, if null there is no limit
     "users": [
         {} # user object
     ]
