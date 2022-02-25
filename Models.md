@@ -15,7 +15,24 @@
 **User**
 ```json
 {
+    "id": "string" # string
     "admin": true # bool
     "name": "string" # string
+}
+```
+**Round**
+```json
+{
+    "user": "string" # string, user id
+    "answers": [
+         {} # answer object
+    ]
+}
+```
+**Answer**
+```json
+{
+    "key": "string" # string,
+    "answer": "string" # string
 }
 ```
