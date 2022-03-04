@@ -9,7 +9,8 @@
     "timelimit": 0, # number, in seconds, if null there is no limit
     "users": [
         {} # user object
-    ]
+    ],
+    "status": 0 # number, enum
 }
 ```
 **User**
