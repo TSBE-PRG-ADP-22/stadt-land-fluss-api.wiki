@@ -30,3 +30,17 @@ Key: 'round-info'
 Message: UserRound[]
 // Sent from the server once all players have turned in their round data.
 ```
+```javascript
+Key: 'answer-disliked'
+Message: Answer
+// Sent from a user to the server once a user dislikes an answer.
+```
+```javascript
+Key: 'answer-liked'
+Message: Answer
+// Sent from a user to the server once a user likes an answer again.
+```
+```javascript
+Key: 'user-ready'
+// Sent from a user to the server once the user is ready to begin the next round.
+```
