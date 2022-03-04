@@ -3,7 +3,7 @@
 ```javascript
 Type: [POST]
 Path: '/lobby'
-Parameters: Lobby
+Body: Lobby
 Answer: Lobby
 // Creates a lobby in the database.
 ```
