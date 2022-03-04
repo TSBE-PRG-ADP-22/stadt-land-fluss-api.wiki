@@ -10,7 +10,7 @@
     "users": [
         {} # user object
     ],
-    "status": 0 # number, enum
+    "status": 0 # status enum
 }
 ```
 **Status (enum)**
