@@ -1,12 +1,17 @@
 **Lobby**
 
 ```javascript
-Message: 'user-added'
-Body: User
+Key: 'user-added'
+Message: User
 // Sent to all users in a lobby when a user is added to it.
 ```
 ```javascript
-Message: 'game-started'
-Body: Lobby
-// Sent to all users in a lobby when the game is started.
+Key: 'round-started'
+Message: char
+// Sent to all users in a lobby when a round has started with the letter of the round.
+```
+```javascript
+key: 'round-finished'
+Message: Lobby
+// Sent to all users in a lobby when a round has ended.
 ```
