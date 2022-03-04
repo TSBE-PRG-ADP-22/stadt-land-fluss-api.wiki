@@ -17,6 +17,16 @@ Message: char
 // Sent to all users in a lobby when a round has started with the letter of the round.
 ```
 ```javascript
-key: 'round-finished'
+Key: 'round-finished'
 // Indicates that a round has finished. Sent from any user to indicate such, or sent from the server to all users if this event has been sent to it or the time limit from the round has occured.
+```
+```javascript
+Key: 'user-round-data'
+Message: UserRound
+// Sent from a user once the round has finished.
+```
+```javascript
+Key: 'round-info'
+Message: UserRound[]
+// Sent from the server once all players have turned in their round data.
 ```
