@@ -4,7 +4,7 @@
 Type: [POST]
 Path: '/lobby'
 Body: Lobby
-Answer: Lobby
+Response: Lobby
 // Creates a lobby in the database.
 ```
 
