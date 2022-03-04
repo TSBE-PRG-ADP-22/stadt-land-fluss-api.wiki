@@ -13,10 +13,3 @@ Path: '/lobby/:id/user'
 Response: Lobby
 // Generates a new user in the lobby and returns the current lobby.
 ```
-```javascript
-Type: [PATCH]
-Path: '/lobby/:id'
-Body: Lobby ('status' property)
-Response: Lobby
-// Starts the game for all players in a lobby.
-```
