@@ -18,5 +18,9 @@ Message: char
 ```
 ```javascript
 key: 'round-finished'
+// Sent from any user in a lobby when the user finished inputting all answers.
+```
+```javascript
+key: 'round-finished'
 // Sent to all users in a lobby when a round has ended from a user or the time limit.
 ```
