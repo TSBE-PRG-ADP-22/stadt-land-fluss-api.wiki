@@ -1,21 +1,10 @@
 **Lobby**
 
-```
+```javascript
 Type: [POST]
-Path: '/lobby/initialize'
-Parameters: null
-Generates a lobby with default settings.
-```
-```
-Type: [POST]
-Path: '/lobby/create'
+Path: '/lobby'
 Parameters: Lobby
-Updates a lobby with user settings.
-```
-```
-Type: [GET]
-Path: '/lobby/join'
-Parameters: string
-Gets a lobby object from it's id.
+Answer: Lobby
+// Creates a lobby in the database.
 ```
 
