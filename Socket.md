@@ -44,6 +44,8 @@ Message: Answer
 Key: 'user-ready'
 // Sent from a user to the server once the user is ready to begin the next round.
 ```
+
+**Ranking**
 ```javascript
 Key: 'game-finished'
 Message: Ranking
