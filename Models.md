@@ -13,6 +13,14 @@
     "status": 0 # number, enum
 }
 ```
+**Status (enum)**
+```
+[
+    0: Pending,
+    1: InProgress,
+    2: Finished
+]
+```
 **User**
 ```json
 {
