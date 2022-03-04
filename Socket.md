@@ -18,6 +18,5 @@ Message: char
 ```
 ```javascript
 key: 'round-finished'
-Message: Lobby
 // Sent to all users in a lobby when a round has ended from a user or the time limit.
 ```
