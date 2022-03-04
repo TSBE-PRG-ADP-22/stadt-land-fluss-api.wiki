@@ -6,11 +6,13 @@ Message: User
 // Sent to all users in a lobby when a user is added to it.
 ```
 
-**Round**
+**Game**
 ```javascript
 Key: 'game-start'
 // Sent from the admin when the game is started. Will start the first round of the game.
 ```
+
+**Round**
 ```javascript
 Key: 'round-started'
 Message: char
@@ -30,6 +32,8 @@ Key: 'round-info'
 Message: UserRound[]
 // Sent from the server once all players have turned in their round data.
 ```
+
+**Review**
 ```javascript
 Key: 'answer-disliked'
 Message: Answer
