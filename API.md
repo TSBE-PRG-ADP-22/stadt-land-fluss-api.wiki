@@ -18,5 +18,5 @@ Type: [PATCH]
 Path: '/lobby/:id'
 Body: Lobby ('status' property)
 Response: Lobby
-// Starts the lobby for all players.
+// Starts the game for all players in a lobby.
 ```
