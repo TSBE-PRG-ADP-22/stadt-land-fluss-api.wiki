@@ -2,8 +2,8 @@
 ```json
 {
     "id": "string", # string
-    "categories": [ # array of strings
-        "string"
+    "categories": [ 
+        {} # category object
     ],
     "rounds": 5, # number
     "timelimit": 0, # number, in seconds, if null there is no limit
@@ -11,6 +11,12 @@
         {} # user object
     ],
     "status": 0 # status enum
+}
+```
+**Category**
+```json
+{
+    "name": "string", # string
 }
 ```
 **Status (enum)**
