@@ -1,6 +1,11 @@
 **Lobby**
 
 ```javascript
+Key: 'join-lobby'
+Message: lobbyId
+// Sent from a user in order to join all messaging for a lobby.
+```
+```javascript
 Key: 'user-added'
 Message: User
 // Sent to all users in a lobby when a user is added to it.
