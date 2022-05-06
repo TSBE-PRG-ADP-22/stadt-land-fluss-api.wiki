@@ -2,7 +2,7 @@
 
 ```javascript
 Key: 'join-lobby'
-Message: lobbyId
+Message: userId
 // Sent from a user in order to join all messaging for a lobby.
 ```
 ```javascript
