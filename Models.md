@@ -35,19 +35,10 @@
     "name": "string" # string
 }
 ```
-**UserRound**
-```json
-{
-    "user": {}, # user object
-    "answers": [
-         {} # answer object
-    ]
-}
-```
 **Answer**
 ```json
 {
-    "key": "string", # string
+    "key": "string", # string (user id)
     "answer": "string", # string
     "downvotes": 0 # number, amounts of people downvoting the answer to be invalid
 }
