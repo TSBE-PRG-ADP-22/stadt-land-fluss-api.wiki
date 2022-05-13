@@ -23,7 +23,8 @@ Message: char
 ```
 ```javascript
 Key: 'round-finished'
-// Indicates that a round has finished. Sent from any user to indicate such, or sent from the server to all users if this event has been sent to it or the time limit from the round has occured.
+Message: char
+// Indicates that a round has finished. Sent from any user to indicate such, or sent from the server to all users if this event has been sent to it or the time limit from the round has occured. The char is the round letter of the round that has finished. The letter has to be sent in both directions.
 ```
 ```javascript
 Key: 'user-round-data'
