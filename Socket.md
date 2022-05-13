@@ -28,7 +28,7 @@ Message: char
 ```
 ```javascript
 Key: 'user-round-data'
-Message: UserRound
+Message: Answer[]
 // Sent from a user once the round has finished.
 ```
 ```javascript
