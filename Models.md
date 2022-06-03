@@ -38,9 +38,10 @@
 **Answer**
 ```json
 {
-    "key": "string", # string (user id)
+    "key": "string", # string (round letter)
     "answer": "string", # string
-    "downvotes": 0 # number, amounts of people downvoting the answer to be invalid
+    "downvotes": 0 # number, amounts of people downvoting the answer to be invalid (read only),
+    "category": {} # category object
 }
 ```
 **Ranking**
