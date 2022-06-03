@@ -40,12 +40,12 @@ Message: UserRound[]
 **Review**
 ```javascript
 Key: 'answer-disliked'
-Message: Answer
+Message: Answer, userId
 // Sent from a user to the server once a user dislikes an answer.
 ```
 ```javascript
 Key: 'answer-liked'
-Message: Answer
+Message: Answer, userId
 // Sent from a user to the server once a user likes an answer again.
 ```
 ```javascript
