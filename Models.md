@@ -59,3 +59,12 @@
     "points": 0 # total points of the user
 }
 ```
+**UserRound**
+```json
+{
+    "user": {}, # user object
+    "answers": [
+         {} # answer object
+     ]
+}
+```
